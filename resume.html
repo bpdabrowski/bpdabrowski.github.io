@@ -4,150 +4,207 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Resume - iOS Engineer">
-    <title>Resume - Your Name</title>
+    <title>Resume - Brendyn Dabrowski</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/resume-page.css">
 </head>
 <body>
-    <div class="resume-container">
-        <!-- Header -->
-        <header class="resume-header">
-            <h1 class="resume-name">YOUR NAME</h1>
-            <p class="resume-title">iOS ENGINEER</p>
-            <div class="resume-contact">
-                <a href="mailto:your.email@example.com">your.email@example.com</a>
-                <span class="separator">•</span>
-                <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
-                <span class="separator">•</span>
-                <a href="https://linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a>
-                <span class="separator">•</span>
-                <span>📍 San Francisco, CA</span>
+    <div class="resume-wrapper">
+        <div class="resume-grid">
+            <!-- LEFT COLUMN -->
+            <div class="resume-left">
+                <!-- Title Badge -->
+                <div class="title-badge">SOFTWARE ENGINEER</div>
+                
+                <!-- Main Heading -->
+                <h1 class="main-heading">Hello, I'm<br>Brendyn Dabrowski.</h1>
+                
+                <!-- Fit Section -->
+                <section class="fit-section">
+                    <h2 class="section-heading">How I fit the Mobile Engineer role at Ford:</h2>
+                    <ul class="fit-list">
+                        <li>3 years experience building mobile apps in Swift and Kotlin at Cerner.</li>
+                        <li>Experience with async programming techniques: Coroutines and GCD.</li>
+                        <li>Experience with building UI in both Android and iOS.</li>
+                        <li>Experience with Volley and Alamofire.</li>
+                        <li>Currently leading migration of Android and iOS apps from MVC to MVVM.</li>
+                        <li>Daily experience in unit testing with XCTest framework.</li>
+                    </ul>
+                </section>
+                
+                <!-- Experience Section -->
+                <section class="experience-section">
+                    <h2 class="section-heading">Experience</h2>
+                    
+                    <div class="job">
+                        <p class="job-company-italic">Cerner Corporation (2018 - Present)</p>
+                        <h3 class="job-title">SOFTWARE ENGINEER (DISTINGUISHED ENGINEER, TOP 3%)</h3>
+                        <p class="job-description">Worked on multiple iOS and Android projects with heavy impact on our applications.</p>
+                        <ul class="job-list">
+                            <li>Increased care team communication workflow by implementing directory contact search functionality in our VoIP app. This dramatically decreases the amount of clicks to call another clinician and allows clinicians the ability to communicate when other users of the app are down.</li>
+                            <li>Kept our VoIP app from being unusable due to Apple push notification privacy restrictions by over-hauling our incoming call functionality to accommodate these new iOS 13 push notification restrictions, which led to no crashes for users when receiving calls.</li>
+                            <li>Improved clinicians ability to quickly call contacts by implementing a more user friendly speed dial list, which led to increased clinician productivity by providing an easier workflow.</li>
+                            <li>Increased iOS and Android development team education by facilitating a programming book club. This led to better architecture, increased readability, and more concise implementations throughout our VoIP and Messenger apps.</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <!-- Projects Section -->
+                <section class="projects-section">
+                    <h2 class="section-heading">Projects</h2>
+                    
+                    <div class="project">
+                        <p class="project-company-italic">Cerner Corporation</p>
+                        <h3 class="project-title">CONNECT VOICE</h3>
+                        <p class="project-description">Currently working on our Voice app in both iOS and Android environments. This app allows clinicians to place calls within their hospital.</p>
+                    </div>
+                    
+                    <div class="project">
+                        <h3 class="project-title">CONNECT MESSENGER</h3>
+                        <p class="project-description">Currently working on our Messenger app in both iOS and Android environments. This app allows clinicians to text message other clinicians within their hospital.</p>
+                    </div>
+                    
+                    <div class="project">
+                        <p class="project-company-italic">Personal Projects</p>
+                        <h3 class="project-title">NEON LEION</h3>
+                        <p class="project-description">Personal iOS app that I built in my free time while working as a System Engineer at Cerner. Accepted to the iOS App Store in March 2018.</p>
+                    </div>
+                </section>
             </div>
-        </header>
-
-        <!-- Summary -->
-        <section class="resume-section">
-            <h2 class="resume-section__title">SUMMARY</h2>
-            <p class="resume-text">
-                iOS engineer with 5+ years of experience building consumer-facing mobile applications. 
-                Passionate about creating delightful user experiences and writing clean, maintainable code. 
-                Proficient in Swift, SwiftUI, and modern iOS development practices.
-            </p>
-        </section>
-
-        <!-- Experience -->
-        <section class="resume-section">
-            <h2 class="resume-section__title">EXPERIENCE</h2>
             
-            <div class="resume-job">
-                <div class="job-header">
-                    <h3 class="job-title">SENIOR iOS ENGINEER</h3>
-                    <span class="job-date">2021 - PRESENT</span>
-                </div>
-                <p class="job-company">Tech Company Inc. • San Francisco, CA</p>
-                <ul class="job-responsibilities">
-                    <li>Led development of flagship iOS app with 1M+ downloads</li>
-                    <li>Architected and implemented new features using SwiftUI and Combine</li>
-                    <li>Mentored junior engineers and conducted code reviews</li>
-                    <li>Reduced app crash rate by 40% through proactive monitoring and testing</li>
-                    <li>Collaborated with design team to implement pixel-perfect UI/UX</li>
-                </ul>
-            </div>
-
-            <div class="resume-job">
-                <div class="job-header">
-                    <h3 class="job-title">iOS ENGINEER</h3>
-                    <span class="job-date">2019 - 2021</span>
-                </div>
-                <p class="job-company">Startup Co. • Remote</p>
-                <ul class="job-responsibilities">
-                    <li>Built iOS app from scratch using Swift and UIKit</li>
-                    <li>Implemented RESTful API integration and Core Data persistence</li>
-                    <li>Optimized app performance resulting in 30% faster load times</li>
-                    <li>Shipped 15+ features across multiple app releases</li>
-                </ul>
-            </div>
-
-            <div class="resume-job">
-                <div class="job-header">
-                    <h3 class="job-title">JUNIOR iOS DEVELOPER</h3>
-                    <span class="job-date">2017 - 2019</span>
-                </div>
-                <p class="job-company">Mobile Agency • New York, NY</p>
-                <ul class="job-responsibilities">
-                    <li>Developed client iOS applications for various industries</li>
-                    <li>Fixed bugs and implemented feature requests</li>
-                    <li>Participated in agile development process with 2-week sprints</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section class="resume-section">
-            <h2 class="resume-section__title">EDUCATION</h2>
-            
-            <div class="resume-education">
-                <div class="education-header">
-                    <h3 class="education-degree">BACHELOR OF SCIENCE IN COMPUTER SCIENCE</h3>
-                    <span class="education-date">2013 - 2017</span>
-                </div>
-                <p class="education-school">University Name • City, State</p>
-                <p class="education-details">GPA: 3.8/4.0 • Dean's List</p>
-            </div>
-        </section>
-
-        <!-- Skills -->
-        <section class="resume-section">
-            <h2 class="resume-section__title">TECHNICAL SKILLS</h2>
-            
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4>Languages</h4>
-                    <p>Swift, Objective-C, Python, JavaScript</p>
+            <!-- RIGHT COLUMN -->
+            <div class="resume-right">
+                <!-- Contact -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">CONTACT</div>
+                    <p class="contact-item">bdabrowski@live.com</p>
+                    <p class="contact-item">816.288.6253</p>
+                    <p class="contact-item"><a href="https://github.com/yourusername" target="_blank">Github</a></p>
                 </div>
                 
-                <div class="skill-category">
-                    <h4>Frameworks</h4>
-                    <p>SwiftUI, UIKit, Combine, Core Data, MapKit, AVFoundation</p>
+                <!-- Awards & Honors -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">AWARDS & HONORS</div>
+                    <p class="award-year">2020 - 2021</p>
+                    <h4 class="award-title">DISTINGUISHED ENGINEER</h4>
+                    <p class="award-description">Yearly performance rating that is given to the top 3% of engineers.</p>
                 </div>
                 
-                <div class="skill-category">
-                    <h4>Tools</h4>
-                    <p>Xcode, Git, GitHub, Firebase, TestFlight, Fastlane</p>
+                <!-- Languages -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">LANGUAGES</div>
+                    
+                    <div class="language-item">
+                        <p class="language-name">Swift</p>
+                        <div class="rating">
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="language-item">
+                        <p class="language-name">Kotlin</p>
+                        <div class="rating">
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="language-item">
+                        <p class="language-name">Objective-C</p>
+                        <div class="rating">
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="language-item">
+                        <p class="language-name">Java</p>
+                        <div class="rating">
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot filled"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
                 </div>
                 
-                <div class="skill-category">
-                    <h4>Practices</h4>
-                    <p>MVVM, TDD, CI/CD, Agile, Code Review, REST APIs</p>
+                <!-- LinkedIn Skill Assessment Badges -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">LINKEDIN SKILL<br>ASSESSMENT BADGES</div>
+                    <ul class="badges-list">
+                        <li>Swift skill assessment badge</li>
+                        <li>Kotlin skill assessment badge</li>
+                        <li>Android skill assessment badge</li>
+                        <li>OOP skill assessment badge</li>
+                    </ul>
+                </div>
+                
+                <!-- Soft Skills -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">SOFT SKILLS</div>
+                    <ul class="skills-list">
+                        <li>Resourceful</li>
+                        <li>Communication</li>
+                        <li>Initiative</li>
+                        <li>Grit</li>
+                        <li>Pragmatic</li>
+                    </ul>
+                </div>
+                
+                <!-- Education -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">EDUCATION</div>
+                    <p class="education-year">2012-2016</p>
+                    <p class="education-degree">B.S. in Information Systems</p>
+                    <p class="education-school">University of Missouri-St. Louis</p>
+                </div>
+                
+                <!-- Interests -->
+                <div class="sidebar-section">
+                    <div class="sidebar-title">INTERESTS</div>
+                    <ul class="interests-list">
+                        <li>Programming</li>
+                        <li>Formula 1</li>
+                        <li>Working on my cars</li>
+                    </ul>
                 </div>
             </div>
-        </section>
-
-        <!-- Projects (Optional) -->
-        <section class="resume-section">
-            <h2 class="resume-section__title">NOTABLE PROJECTS</h2>
-            
-            <div class="resume-project">
-                <h3 class="project-name">Project Name</h3>
-                <p class="project-description">
-                    Built a social networking app with real-time messaging, photo sharing, and user profiles. 
-                    Technologies: SwiftUI, Firebase, Combine.
-                </p>
-            </div>
-
-            <div class="resume-project">
-                <h3 class="project-name">Another Project</h3>
-                <p class="project-description">
-                    Developed a productivity app featuring calendar integration, task management, and push notifications. 
-                    Technologies: UIKit, Core Data, CloudKit.
-                </p>
-            </div>
-        </section>
-
+        </div>
+        
         <!-- Footer -->
         <footer class="resume-footer">
             <a href="index.html" class="back-link">← BACK TO PORTFOLIO</a>
-            <p class="print-info">💾 Save as PDF using your browser's print function</p>
         </footer>
     </div>
 </body>
