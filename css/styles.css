@@ -117,31 +117,6 @@ h1, h2, h3 {
     font-weight: 400;
 }
 
-.hero__grid {
-    display: flex;
-    gap: var(--spacing-xs);
-    margin-top: var(--spacing-lg);
-    align-items: flex-end;
-}
-
-.grid__bar {
-    width: clamp(40px, 8vw, 80px);
-    background-color: var(--color-text);
-    animation: bar-bounce 1.5s ease-in-out infinite;
-}
-
-.grid__bar:nth-child(1) { height: 60px; animation-delay: 0s; }
-.grid__bar:nth-child(2) { height: 120px; animation-delay: 0.1s; }
-.grid__bar:nth-child(3) { height: 80px; animation-delay: 0.2s; }
-.grid__bar:nth-child(4) { height: 140px; animation-delay: 0.3s; }
-.grid__bar:nth-child(5) { height: 100px; animation-delay: 0.4s; }
-.grid__bar:nth-child(6) { height: 90px; animation-delay: 0.5s; }
-
-@keyframes bar-bounce {
-    0%, 100% { transform: scaleY(1); }
-    50% { transform: scaleY(0.7); }
-}
-
 /* ============================================
    SECTION HEADERS
    ============================================ */
