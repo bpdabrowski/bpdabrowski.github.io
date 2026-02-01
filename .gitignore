@@ -1,0 +1,26 @@
+# Project files
+*.DS_Store
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+
+# Thumbnails
+Thumbs.db
+
+# Design files (keep originals separate)
+*.sketch
+*.fig
+*.xd
+*.psd
+
+# Screenshots/references
+*page.png
+Lex*.png
