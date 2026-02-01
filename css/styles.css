@@ -15,12 +15,12 @@
 }
 
 :root {
-    /* Color Palette - UGLYCASH Inspired */
-    --color-bg: #FFFFFF;
-    --color-text: #000000;
-    --color-accent-primary: #000000;  /* Black */
-    --color-accent-secondary: #F0F0F0; /* Light gray */
-    --color-accent-tertiary: #666666;  /* Dark gray */
+    /* Color Palette - UGLYCASH Inspired (Inverted) */
+    --color-bg: #000000;
+    --color-text: #FFFFFF;
+    --color-accent-primary: #FFFFFF;  /* White */
+    --color-accent-secondary: #1A1A1A; /* Dark gray */
+    --color-accent-tertiary: #999999;  /* Light gray */
     
     /* Typography */
     --font-primary: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Arial', sans-serif;
