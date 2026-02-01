@@ -2,7 +2,7 @@
    FONTS
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
 
 /* ============================================
    CSS RESET & BASE STYLES
@@ -24,7 +24,7 @@
     
     /* Typography */
     --font-primary: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Arial', sans-serif;
-    --font-secondary: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Arial', sans-serif;
+    --font-secondary: 'Space Mono', 'Courier New', monospace;
     --font-size-hero: clamp(3rem, 12vw, 10rem);
     --font-size-h1: clamp(2.5rem, 8vw, 6rem);
     --font-size-h2: clamp(2rem, 6vw, 4rem);
