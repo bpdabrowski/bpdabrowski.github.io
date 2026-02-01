@@ -9,12 +9,12 @@
 }
 
 :root {
-    /* Color Palette */
+    /* Color Palette - Lex Inspired */
     --color-bg: #000000;
     --color-text: #FFFFFF;
-    --color-accent-yellow: #FFE500;
-    --color-accent-green: #00FF00;
-    --color-accent-pink: #FF00FF;
+    --color-accent-primary: #00FF00;  /* Neon green */
+    --color-accent-secondary: #FFFFFF; /* White */
+    --color-accent-tertiary: #FF00FF;  /* Pink accent */
     
     /* Typography */
     --font-primary: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Arial', sans-serif;
@@ -58,7 +58,7 @@ h1, h2, h3 {
 .section__title {
     font-size: var(--font-size-h1);
     margin-bottom: var(--spacing-md);
-    color: var(--color-accent-yellow);
+    color: var(--color-accent-primary);
 }
 
 /* ============================================
@@ -77,14 +77,14 @@ h1, h2, h3 {
 
 .hero__name {
     font-size: var(--font-size-hero);
-    color: var(--color-accent-yellow);
+    color: var(--color-text);
     margin-bottom: var(--spacing-xs);
     line-height: 0.85;
 }
 
 .hero__title {
     font-size: var(--font-size-h2);
-    color: var(--color-accent-green);
+    color: var(--color-accent-primary);
     font-weight: 900;
     margin-bottom: var(--spacing-sm);
 }
@@ -102,7 +102,7 @@ h1, h2, h3 {
 
 .about {
     padding: var(--spacing-lg) var(--spacing-md);
-    background-color: var(--color-accent-yellow);
+    background-color: var(--color-accent-primary);
     color: var(--color-bg);
 }
 
@@ -133,7 +133,7 @@ h1, h2, h3 {
 }
 
 .skill__block {
-    background-color: var(--color-accent-pink);
+    background-color: var(--color-accent-primary);
     color: var(--color-bg);
     padding: var(--spacing-sm);
     font-size: var(--font-size-h3);
@@ -146,7 +146,7 @@ h1, h2, h3 {
 
 .skill__block:hover {
     transform: rotate(-2deg) scale(1.05);
-    background-color: var(--color-accent-green);
+    background-color: var(--color-text);
 }
 
 /* ============================================
@@ -155,7 +155,7 @@ h1, h2, h3 {
 
 .projects {
     padding: var(--spacing-lg) var(--spacing-md);
-    background-color: var(--color-accent-green);
+    background-color: var(--color-text);
     color: var(--color-bg);
 }
 
@@ -178,7 +178,7 @@ h1, h2, h3 {
 .project__image {
     width: 100%;
     aspect-ratio: 16 / 9;
-    background-color: var(--color-accent-pink);
+    background-color: var(--color-accent-primary);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -193,13 +193,13 @@ h1, h2, h3 {
 
 .project__title {
     font-size: var(--font-size-h3);
-    color: var(--color-accent-yellow);
+    color: var(--color-accent-primary);
     padding: var(--spacing-sm);
     padding-bottom: var(--spacing-xs);
 }
 
 .project__description {
-    color: var(--color-text);
+    color: #CCCCCC;
     padding: 0 var(--spacing-sm);
     font-size: var(--font-size-body);
     margin-bottom: var(--spacing-sm);
@@ -213,7 +213,7 @@ h1, h2, h3 {
 }
 
 .tag {
-    background-color: var(--color-accent-pink);
+    background-color: var(--color-accent-primary);
     color: var(--color-bg);
     padding: 0.5rem 1rem;
     font-weight: 700;
@@ -227,7 +227,7 @@ h1, h2, h3 {
 
 .resume {
     padding: var(--spacing-lg) var(--spacing-md);
-    background-color: var(--color-accent-pink);
+    background-color: var(--color-accent-primary);
     color: var(--color-bg);
     text-align: center;
 }
@@ -239,19 +239,19 @@ h1, h2, h3 {
 .resume__download {
     display: inline-block;
     background-color: var(--color-bg);
-    color: var(--color-accent-yellow);
+    color: var(--color-text);
     padding: var(--spacing-sm) var(--spacing-md);
     font-size: var(--font-size-h3);
     font-weight: 900;
     text-decoration: none;
     text-transform: uppercase;
     border: 6px solid var(--color-bg);
-    transition: transform 0.2s ease;
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
 }
 
 .resume__download:hover {
     transform: scale(1.05) rotate(-2deg);
-    background-color: var(--color-accent-yellow);
+    background-color: var(--color-text);
     color: var(--color-bg);
 }
 
@@ -275,23 +275,23 @@ h1, h2, h3 {
 
 .contact__link {
     display: inline-block;
-    background-color: var(--color-accent-yellow);
+    background-color: var(--color-accent-primary);
     color: var(--color-bg);
     padding: var(--spacing-sm) var(--spacing-md);
     font-size: var(--font-size-h3);
     font-weight: 900;
     text-decoration: none;
     text-transform: uppercase;
-    border: 6px solid var(--color-accent-yellow);
-    transition: transform 0.2s ease, background-color 0.2s ease;
+    border: 6px solid var(--color-accent-primary);
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
     width: 100%;
     max-width: 400px;
 }
 
 .contact__link:hover {
     transform: rotate(2deg);
-    background-color: var(--color-accent-green);
-    border-color: var(--color-accent-green);
+    background-color: var(--color-text);
+    border-color: var(--color-text);
 }
 
 .contact__copyright {
