@@ -1,6 +1,6 @@
 # Personal site
 
-Brendyn Dabrowski's site, live at <https://bpdabrowski.github.io/resume-site/>.
+Brendyn Dabrowski's site, live at <https://bpdabrowski.github.io/>.
 
 Three static pages: `index.html` (home), `about/index.html` and `resume/index.html`. They share `css/styles.css`, which has the screen and print styles. No build step and no JavaScript. GitHub Pages publishes the `main` branch.
 
@@ -15,3 +15,5 @@ The downloadable PDF is printed from the resume page. After changing the content
 Check that it still fits on one page.
 
 `resume.html` only redirects to the resume page, so older links keep working.
+
+The `resume-site/` folder forwards links from the old address, `bpdabrowski.github.io/resume-site/`.
