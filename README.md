@@ -1,44 +1,17 @@
-# Brutalist Resume Website
+# Personal site
 
-A bold, high-contrast personal portfolio website for an iOS engineer.
+Brendyn Dabrowski's site, live at <https://bpdabrowski.github.io/resume-site/>.
 
-## Tech Stack
-- HTML5
-- CSS3 (no frameworks)
-- Vanilla JavaScript
-- GitHub Pages
+Three static pages: `index.html` (home), `about/index.html` and `resume/index.html`. They share `css/styles.css`, which has the screen and print styles. No build step and no JavaScript. GitHub Pages publishes the `main` branch.
 
-## Features
-- 📱 Fully responsive design
-- 🎨 Brutalist aesthetic with bold colors
-- ⚡ Fast loading (static site)
-- ♿ Semantic HTML for accessibility
-- 🎯 Single-page layout with smooth scrolling
+## Regenerate the PDF
 
-## Local Development
-1. Clone this repository
-2. Open `index.html` in your browser
-3. No build step required!
+The downloadable PDF is printed from the resume page. After changing the content, run this from the repo folder:
 
-## Deployment
-This site is designed to be deployed on GitHub Pages:
-1. Push to GitHub
-2. Enable GitHub Pages in repository settings
-3. Select main branch as source
-4. Your site will be live at `https://yourusername.github.io/resume-site`
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer --virtual-time-budget=10000 --print-to-pdf="$PWD/Brendyn-Dabrowski-Resume.pdf" "file://$PWD/resume/index.html"
+```
 
-## Customization
-- Edit content in `index.html`
-- Modify colors in `css/styles.css` (CSS variables in `:root`)
-- Add your project images to `assets/images/`
-- Replace resume PDF in `assets/resume/`
+Check that it still fits on one page.
 
-## Color Palette
-- Black: `#000000` (background)
-- Yellow: `#FFE500` (primary accent)
-- Green: `#00FF00` (secondary accent)
-- Pink: `#FF00FF` (tertiary accent)
-- White: `#FFFFFF` (text)
-
----
-Built with ❤️ and brutalism
+`resume.html` only redirects to the resume page, so older links keep working.
